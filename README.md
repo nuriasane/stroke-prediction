@@ -1,7 +1,7 @@
 # Stroke Prediction: Data Quality and Model Development
 
 [![Demo](https://img.shields.io/badge/demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/nuriasane/stroke-risk-demo)
-![Python](https://img.shields.io/badge/python-3.12-blue)
+![Python](https://img.shields.io/badge/python-3.13-blue)
 ![Tests](https://img.shields.io/badge/tests-5%20passing-brightgreen)
 
 Final project for the course *Data-Driven Machine Learning: Ensuring Quality in Model Development* (AI Engineering).
